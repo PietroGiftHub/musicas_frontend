@@ -39,4 +39,8 @@ async function apagarMusica(id) {
     alert(respostaTransformada.mensagem)
 
     window.location.reload()
+
 }
+
+
+
